@@ -16,10 +16,6 @@ const progressSchema = new mongoose.Schema(
       type: String,
       default: '',
     },
-    streak: {
-      type: Number,
-      default: 0,
-    },
   },
   {
     timestamps: true,
